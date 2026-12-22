@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cartes et abonnements France</title>
+<meta name="claude:search" content="Boutique en ligne de cartes cadeaux et abonnements région France : PlayStation, Xbox, Apple, Google Play, V-Bucks, Roblox, Disney+, Crunchyroll, Snapchat. On choisit les montants, on paie par Airtel Money ou Orange Money, puis la commande part sur WhatsApp avec un code unique. Prix en dollars et en francs congolais.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0f24;--bg2:#171d42;--card:#121734;--line:#262d5e;--fg:#f2f4ff;--mut:#a3aad6;--acc:#ffd23f;--acc-fg:#1d1600;--ok:#2fbf71;--ok-fg:#04210f;--bad:#ff6b7d;--wa:#25d366;--bar:#070a1a;--bar-fg:#e9ecff;color-scheme:dark;
+--font:'Montserrat',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--fg);line-height:1.5;font-size:15px;-webkit-font-smoothing:antialiased;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-bottom:92px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--acc)}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1080px;margin:0 auto}
+.full{margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px))) 0 calc(-1*max(16px,env(safe-area-inset-right,0px)));padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.topbar{background:var(--acc);color:var(--acc-fg);font-weight:600;font-size:12.5px;text-align:center;padding:8px 0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:10px;height:60px}
+.brand{flex:1;min-width:0;font-weight:700;font-size:17px;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.iconbtn{position:relative;flex:none;height:40px;min-width:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:13.5px;cursor:pointer;text-decoration:none;color:var(--fg)}
+.iconbtn svg{width:19px;height:19px}
+.iconbtn:hover{border-color:var(--mut)}
+@media(max-width:460px){#waTop span{display:none}}
+.badge{position:absolute;top:-6px;right:-6px;min-width:19px;height:19px;border-radius:10px;background:var(--acc);color:var(--acc-fg);font-size:11px;font-weight:700;display:grid;place-items:center;padding:0 5px}
+.hero{background:var(--bg);border-bottom:1px solid var(--line)}
+.hero .wrap{padding:40px 0 36px}
+h1{font-size:clamp(28px,6.4vw,44px);line-height:1.1;letter-spacing:-.03em;font-weight:700;max-width:720px;text-wrap:balance}
+.lead{color:var(--mut);font-size:16px;max-width:560px;margin:14px 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:8px;padding:14px 22px;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none;background:var(--acc);color:var(--acc-fg)}
+.btn.ok{background:var(--ok);color:var(--ok-fg)}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--fg)}.btn.block{width:100%}
+.btn[disabled]{opacity:.55;cursor:default}
+.pay{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:22px;color:var(--mut);font-size:13px;font-weight:500}
+h2{font-size:clamp(20px,4.2vw,26px);letter-spacing:-.02em;font-weight:700;margin-bottom:4px}
+section{padding:36px 0 4px}
+.sub{color:var(--mut);margin-bottom:18px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.step{padding:18px 20px;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0}
+@media(min-width:760px){.step{border-bottom:0;border-right:1px solid var(--line)}.step:last-child{border-right:0}}
+.step small{display:block;color:var(--mut);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-bottom:4px}
+.step b{display:block;margin-bottom:2px}.step span{color:var(--mut);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:12px;min-width:0;transition:border-color .15s,box-shadow .15s}
+.prod:hover{border-color:var(--acc)}
+.tile{width:52px;height:52px;border-radius:12px;display:grid;place-items:center}
+.tile svg{width:56%;height:56%}
+.prod h3{font-size:16px;font-weight:600;letter-spacing:-.01em}
+.prod small{display:block;color:var(--mut);font-size:12.5px}
+.from{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);color:var(--mut);font-size:12.5px}
+.from b{color:var(--fg);font-size:16px;font-weight:700;margin-left:2px}
+.tag{display:none}
+.notice{margin-top:22px;padding:16px 18px;border-radius:10px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);font-size:14px}
+.notice b{font-weight:700}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:8px}
+summary{font-weight:600;cursor:pointer}details p{color:var(--mut);margin-top:8px;font-size:14.5px}
+footer{margin-top:44px;border-top:1px solid var(--line);padding:22px 0 8px;color:var(--mut);font-size:13px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:var(--bar);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}
+.cartbar.on{transform:none}.cartbar .wrap{display:flex;align-items:center;gap:12px}
+.cartbar .t{flex:1;min-width:0;font-weight:600}.cartbar .t small{display:block;color:var(--mut);font-weight:500;font-size:13px}
+.veil{position:fixed;inset:0;z-index:50;background:rgba(10,12,18,.55);display:none}
+.veil.on{display:block}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:94%;overflow:auto;background:var(--bg);border-radius:16px 16px 0 0;padding:20px max(18px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px));animation:up .22s ease-out}
+@media(min-width:760px){.sheet{left:50%;right:auto;bottom:auto;top:50%;width:540px;max-height:90%;transform:translate(-50%,-50%);border-radius:16px;animation:none}}
+@keyframes up{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+.sh{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.sh h3{font-size:19px;font-weight:700;letter-spacing:-.02em;flex:1}
+.x{flex:none;width:38px;height:38px;border-radius:8px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:16px}
+.opt{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 10px 10px 12px;margin-bottom:8px}
+.opt .l{min-width:76px;padding:8px 10px;border-radius:8px;font-weight:700;text-align:center;font-size:14px}
+.opt .p{flex:1;min-width:0}.opt .p b{font-size:18px;font-weight:700}.opt .p small{display:block;color:var(--mut);font-size:12px}
+.add{flex:none;border:0;border-radius:8px;padding:11px 16px;font-weight:600;cursor:pointer;background:var(--acc);color:var(--acc-fg)}
+.qty{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2px}
+.qty button{width:34px;height:34px;border:0;border-radius:6px;background:transparent;font-size:18px;font-weight:600;cursor:pointer}
+.qty span{min-width:22px;text-align:center;font-weight:600}
+.line{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.line .tile{width:42px;height:42px;border-radius:10px}.line .n{flex:1;min-width:0;font-weight:600}.line .n small{display:block;color:var(--mut);font-weight:400}
+.tot{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;font-weight:600;margin:16px 0 4px}.tot b{font-size:24px;font-weight:700;color:var(--acc)}
+.fc{color:var(--mut);font-size:13px;text-align:right;margin-bottom:16px}
+label.f{display:block;font-weight:600;font-size:13px;margin:14px 0 6px}
+input[type=text],input[type=email],input[type=tel]{width:100%;padding:13px;border-radius:8px;border:1px solid var(--line);background:var(--card);outline:none}
+input:focus{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+.hint{color:var(--mut);font-size:12.5px;margin-top:5px}
+.paym{display:grid;gap:8px;margin-top:8px}
+.pm{display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}
+.pm input{accent-color:var(--acc);width:18px;height:18px;flex:none}
+.pm.sel{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.pm .dot{width:30px;height:30px;border-radius:7px;display:grid;place-items:center;font-size:10.5px;font-weight:700;flex:none}
+.how{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:14px}
+.how ol{padding-left:20px;display:grid;gap:5px}.how code{background:var(--bg2);padding:2px 7px;border-radius:6px;font-weight:600;word-break:break-all;user-select:all}
+.how .big{display:block;margin:8px 0 2px;font-size:22px;font-weight:700}
+.check{display:flex;gap:12px;align-items:flex-start;margin-top:16px;padding:14px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:13.5px}
+.check input{width:20px;height:20px;accent-color:var(--acc);flex:none;margin-top:2px}
+.err{margin-top:14px;padding:12px 14px;border-radius:8px;background:color-mix(in srgb,var(--bad) 12%,var(--card));border:1px solid var(--bad);font-weight:600;font-size:14px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.done{text-align:center;padding:8px 0}
+.ring{width:64px;height:64px;border-radius:50%;margin:6px auto 14px;background:color-mix(in srgb,var(--ok) 14%,var(--card));border:2px solid var(--ok);display:grid;place-items:center}
+.ring svg{width:32px;height:32px}
+.wait{margin:16px 0;padding:14px 16px;border-radius:10px;background:var(--card);border:1px solid var(--line);text-align:left}
+.wait .row{display:flex;gap:12px;align-items:center;padding:7px 0}.wait .row i{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:12px}
+.d1{background:var(--ok);color:var(--ok-fg)}.d2{background:var(--acc);color:var(--acc-fg)}.d3{background:var(--bg2);color:var(--mut)}
+.refn{display:inline-block;margin:6px 0 2px;padding:7px 14px;border-radius:8px;background:var(--bg2);font-weight:700;letter-spacing:.05em}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.fly{position:fixed;z-index:95;width:22px;height:22px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 35%,transparent);pointer-events:none}
+.add{transition:background .15s,transform .1s}.add:active{transform:scale(.95)}
+.add.added{background:var(--ok);color:var(--ok-fg)}
+@keyframes bump{0%{transform:scale(1)}35%{transform:scale(1.28)}70%{transform:scale(.94)}100%{transform:scale(1)}}
+.badge.bump,#cartTop.bump{animation:bump .45s ease-out}
+.cartbar.bump .t b,.cartbar.bump .t{animation:bump .45s ease-out}
+.paylogos{display:flex;flex-wrap:wrap;gap:10px}
+.pl{display:flex;align-items:center;gap:10px;height:54px;padding:0 16px;border-radius:10px;background:#fff;color:#11141b;font-weight:600;font-size:14px}
+.cp{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg2)}
+.cp small{display:block;color:var(--mut);font-size:12px}.cp strong{font-size:17px;letter-spacing:.02em;word-break:break-all}
+.cbtn{flex:none;border:1px solid var(--acc);background:transparent;color:var(--acc);border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+.lastbox{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:12px 14px;border:1px solid var(--acc);border-radius:10px;background:var(--card)}
+.lastbox[hidden]{display:none}.lastbox small{display:block;color:var(--mut);font-size:12px}.lastbox strong{letter-spacing:.05em}
+.dial{margin-top:12px;padding:14px;border-radius:14px;background:#0a0e26;border:1px solid var(--line)}
+.dscr{text-align:center;padding:10px 0 12px}.dscr small{display:block;color:var(--mut);font-size:12px;font-weight:600}.dscr strong{display:block;font-size:40px;letter-spacing:.08em;color:var(--acc);margin-top:2px}
+.dkeys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:240px;margin:0 auto 14px}
+.dk{height:44px;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:700;background:var(--bg2);color:var(--mut)}
+.dk.on{background:color-mix(in srgb,var(--acc) 22%,var(--bg2));color:var(--fg);box-shadow:0 0 0 2px var(--acc) inset}
+.dcall{display:flex;align-items:center;justify-content:center;gap:10px;height:54px;border-radius:999px;background:var(--ok);color:var(--ok-fg);font-weight:800;font-size:16px;text-decoration:none}
+.dcopy{display:block;width:100%;margin-top:10px}
+.toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom,0px));transform:translate(-50%,16px);background:var(--acc);color:var(--acc-fg);font-weight:600;font-size:14px;padding:10px 16px;border-radius:8px;z-index:80;opacity:0;pointer-events:none;transition:.2s;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+
+</head><body>
+<div class="topbar full">Cartes région France uniquement · Code envoyé par e-mail</div>
+<header class="full"><div class="wrap">
+  <div class="brand" id="shopName"></div>
+  <a class="iconbtn" id="waTop" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#25d366" id="waIco"></svg><span>WhatsApp</span></a>
+  <button class="iconbtn" id="cartTop" aria-label="Panier"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM1 2v2h2l3.6 7.6-1.4 2.4A2 2 0 0 0 7 17h12v-2H7.4l1.1-2h7.5a2 2 0 0 0 1.7-1l3.6-6.5A1 1 0 0 0 20.4 4H5.2l-.9-2z"/></svg><span class="badge" id="cartCount" hidden>0</span></button>
+</div></header>
+<div class="hero full"><div class="wrap">
+  <h1>Cartes cadeaux et abonnements, <span style="color:var(--acc)">région France</span></h1>
+  <p class="lead">PlayStation, Apple, Xbox, Google Play, V-Bucks, Roblox, Crunchyroll, Disney+ et Snapchat. Tu paies en Mobile Money, et ton code arrive par e-mail.</p>
+  <a class="btn" href="#produits">Voir les produits</a>
+  <div class="pay"><span>Airtel Money</span><span>Orange Money</span></div>
+</div></div>
+<main class="wrap">
+  <div class="lastbox" id="last" hidden></div>
+  <section id="produits" aria-labelledby="h-prod"><h2 id="h-prod">Produits</h2><p class="sub">Choisis un produit pour voir les montants disponibles.</p>
+    <div class="grid" id="grid"></div>
+    <div class="notice"><b>Cartes région France uniquement.</b> Elles fonctionnent seulement sur un compte créé avec la France comme pays (PlayStation, Apple ID, Xbox, Google Play, Epic Games, Roblox…). Vérifie la région de ton compte avant de commander.</div>
+  </section>
+  <section aria-labelledby="h-how"><h2 id="h-how">Comment commander</h2><p class="sub"></p>
+    <div class="steps">
+      <div class="step"><small>Étape 1</small><b>Choisis ta carte</b><span>Ajoute les montants ou abonnements au panier.</span></div>
+      <div class="step"><small>Étape 2</small><b>Envoie ta commande</b><span>Paie par Mobile Money, puis envoie ta commande.</span></div>
+      <div class="step"><small>Étape 3</small><b>Reçois ton code</b><span>Une fois le paiement vérifié, ton code arrive par e-mail.</span></div>
+    </div></section>
+  <section aria-labelledby="h-faq"><h2 id="h-faq">Questions fréquentes</h2><p class="sub"></p>
+    <details><summary>Que se passe-t-il après ma commande ?</summary><p>Quand ton paiement est vérifié, on t’envoie ton code par e-mail depuis abonnement.cartes243@gmail.com. Pense à regarder tes spams et à ajouter cette adresse à tes contacts.</p></details>
+    <details><summary>Qu’est-ce que la région France ?</summary><p>Le compte sur lequel tu utilises la carte doit être créé avec la France comme pays ou région. Une carte France ne marche pas sur un compte d’un autre pays.</p></details>
+    <details><summary>Comment payer ?</summary><p>Par Airtel Money ou Orange Money. Au moment de commander, le site te donne le numéro, le montant exact et ton code de commande : tu peux payer tout de suite, sans nous écrire d’abord.</p></details>
+    <details><summary>J’ai un problème avec ma commande</summary><p>Écris-nous sur WhatsApp avec ton code de commande (il commence par CMD-).</p></details>
+  </section>
+<section aria-labelledby="h-pay" class="payblock"><h2 id="h-pay">Moyens de paiement</h2><p class="sub">Paiement par Mobile Money.</p>
+<div class="paylogos">
+<div class="pl"><svg viewBox="0 0 24 24" width="30" height="30" fill="#e40000" aria-hidden="true"><path d="M7.137 23.862c.79 0 1.708-.19 2.751-.554 1.55-.538 2.784-1.281 3.986-2.009l.316-.205a30 30 0 0 0 3.764-2.72 16.57 16.57 0 0 0 5.457-7.529c.395-1.138.949-3.384.268-5.487a7.12 7.12 0 0 0-2.862-3.749c-.158-.126-1.898-1.47-5.203-1.47-3.005 0-6.31 1.107-9.806 3.32l-.11.08-.317.205a20 20 0 0 0-2.309 1.693C1.585 6.813-.091 9.106.004 11.067c.031.79.427 1.534 1.075 2.008a3.47 3.47 0 0 0 2.214.68c1.803 0 3.765-.948 5.109-1.74l.253-.157.696-.443.237-.158c1.898-1.234 3.875-2.515 6.105-3.258a5.3 5.3 0 0 1 1.55-.285 3 3 0 0 1 .664.08 2.11 2.11 0 0 1 1.47 1.106c.523 1.012.396 2.61-.316 4.08a17.9 17.9 0 0 1-4.887 5.836 19.5 19.5 0 0 1-3.194 2.215l-.095.031a9.6 9.6 0 0 1-1.471.696l-.08.032-.41.158c-2.23.57-.87-1.329-.87-1.329.474-.537.98-1.028 1.518-1.502.316-.269.633-.554.933-.854l.064-.063c.395-.38.933-.902.901-1.645-.047-.98-1.075-1.582-2.056-1.613h-.063c-.95 0-1.819.522-2.404.98a7.3 7.3 0 0 0-1.598 1.74c-.6.901-1.85 3.226-.632 5.077.49.743 1.313 1.123 2.42 1.123"/></svg><span>Airtel Money</span></div>
+<div class="pl"><svg viewBox="0 0 24 24" width="30" height="30" fill="#ff7900" aria-hidden="true"><path d="M0 0h24v24H0zm3.43 20.572h17.143v-3.429H3.43z"/></svg><span>Orange Money</span></div>
+</div></section>
+  <footer><span>© <span id="yr"></span> <span id="foot"></span></span><span>Cartes cadeaux et abonnements · Région France</span><span>E-mail : abonnement.cartes243@gmail.com</span></footer>
+</main>
+
+<div class="cartbar" id="cartbar"><div class="wrap"><div class="t"><span id="barN"></span><small id="barT"></small></div><button class="btn" id="barGo">Voir le panier</button></div></div>
+<div class="toast" id="toast"></div>
+<div class="veil" id="veil" role="dialog" aria-modal="true"><div class="sheet" id="sheet"></div></div>
+
+<script>window.SHOP={name:"Carte Abonnement",whatsapp:"243964066379",whatsappDisplay:"+243 96 40 66 379",email:"abonnement.cartes243@gmail.com",payments:{airtel:{number:"+243 96 40 66 379",holder:"",ussd:"*501#"},orange:{number:"+243 80 20 47 155",holder:"",ussd:"*144#"},card:{url:""}}};</script>
+<script>
+const CATALOG={"currency": "USD", "fcRate": 2250, "region": "France", "products": [{"id": "ps", "name": "PlayStation", "type": "carte", "subtitle": "PlayStation Store · France", "c1": "#3d9bff", "c2": "#0044a8", "fg": "#ffffff", "options": [{"id": "ps-10", "label": "10 $", "price": 14}, {"id": "ps-20", "label": "20 $", "price": 24}, {"id": "ps-30", "label": "30 $", "price": 35}, {"id": "ps-40", "label": "40 $", "price": 45}, {"id": "ps-50", "label": "50 $", "price": 57}, {"id": "ps-60", "label": "60 $", "price": 67}, {"id": "ps-100", "label": "100 $", "price": 118}]}, {"id": "apple", "name": "Apple", "type": "carte", "subtitle": "App Store & iTunes · France", "c1": "#5a5a62", "c2": "#121214", "fg": "#ffffff", "options": [{"id": "apple-10", "label": "10 $", "price": 16}, {"id": "apple-20", "label": "20 $", "price": 27}, {"id": "apple-30", "label": "30 $", "price": 39}, {"id": "apple-40", "label": "40 $", "price": 49}, {"id": "apple-50", "label": "50 $", "price": 60}, {"id": "apple-100", "label": "100 $", "price": 122}]}, {"id": "xb", "name": "Xbox", "type": "carte", "subtitle": "Xbox · France", "c1": "#107c10", "c2": "#0b5a0b", "fg": "#ffffff", "options": [{"id": "xb-5", "label": "5 €", "price": 8}, {"id": "xb-10", "label": "10 €", "price": 13}, {"id": "xb-20", "label": "20 €", "price": 24}, {"id": "xb-25", "label": "25 €", "price": 29}, {"id": "xb-30", "label": "30 €", "price": 35}, {"id": "xb-45", "label": "45 €", "price": 52}, {"id": "xb-75", "label": "75 €", "price": 83}, {"id": "xb-80", "label": "80 €", "price": 88}, {"id": "xb-100", "label": "100 €", "price": 110}]}, {"id": "gp", "name": "Google Play", "type": "carte", "subtitle": "Google Play · France", "c1": "#01875f", "c2": "#016044", "fg": "#ffffff", "options": [{"id": "gp-5", "label": "5 €", "price": 8}, {"id": "gp-10", "label": "10 €", "price": 13}, {"id": "gp-15", "label": "15 €", "price": 18}, {"id": "gp-20", "label": "20 €", "price": 23}, {"id": "gp-25", "label": "25 €", "price": 28}, {"id": "gp-30", "label": "30 €", "price": 33}, {"id": "gp-40", "label": "40 €", "price": 43}, {"id": "gp-50", "label": "50 €", "price": 53}, {"id": "gp-60", "label": "60 €", "price": 63}, {"id": "gp-75", "label": "75 €", "price": 78}, {"id": "gp-100", "label": "100 €", "price": 104}, {"id": "gp-150", "label": "150 €", "price": 156}, {"id": "gp-200", "label": "200 €", "price": 208}, {"id": "gp-250", "label": "250 €", "price": 260}, {"id": "gp-300", "label": "300 €", "price": 312}]}, {"id": "vb", "name": "V-Bucks", "type": "carte", "subtitle": "Fortnite · France", "c1": "#8f6bff", "c2": "#3322c9", "fg": "#ffffff", "options": [{"id": "vb-10", "label": "10 $", "price": 13}, {"id": "vb-20", "label": "20 $", "price": 24}, {"id": "vb-30", "label": "30 $", "price": 35}, {"id": "vb-40", "label": "40 $", "price": 44}, {"id": "vb-50", "label": "50 $", "price": 57}, {"id": "vb-100", "label": "100 $", "price": 117}]}, {"id": "rb", "name": "Roblox", "type": "carte", "subtitle": "Roblox · France", "c1": "#3a3d42", "c2": "#0c0d0f", "fg": "#ffffff", "options": [{"id": "rb-10", "label": "10 $", "price": 14}, {"id": "rb-20", "label": "20 $", "price": 25}, {"id": "rb-30", "label": "30 $", "price": 36}, {"id": "rb-40", "label": "40 $", "price": 45}, {"id": "rb-50", "label": "50 $", "price": 55}, {"id": "rb-100", "label": "100 $", "price": 113}, {"id": "rb-150", "label": "150 $", "price": 163}]}, {"id": "cr", "name": "Crunchyroll", "type": "abonnement", "subtitle": "Abonnement · France", "c1": "#ff9a4a", "c2": "#f0640a", "fg": "#ffffff", "options": [{"id": "cr-1mois", "label": "1 mois", "price": 14}, {"id": "cr-3mois", "label": "3 mois", "price": 28}, {"id": "cr-12mois", "label": "12 mois", "price": 83}]}, {"id": "dp", "name": "Disney+", "type": "abonnement", "subtitle": "Abonnement · Standard · France", "c1": "#113ccf", "c2": "#0b2a96", "fg": "#ffffff", "options": [{"id": "dp-3mois", "label": "3 mois", "price": 39}, {"id": "dp-12mois", "label": "12 mois", "price": 121}]}, {"id": "sn", "name": "Snapchat", "type": "abonnement", "subtitle": "Abonnement · France", "c1": "#fffd5c", "c2": "#ffe600", "fg": "#0b0b0b", "options": [{"id": "sn-3mois", "label": "3 mois", "price": 13}, {"id": "sn-6mois", "label": "6 mois", "price": 24}, {"id": "sn-12mois", "label": "12 mois", "price": 35}]}]};
+const ICONS={"ps": "<path d=\"M8.984 2.596v17.547l3.915 1.261V6.688c0-.69.304-1.151.794-.991.636.18.76.814.76 1.505v5.875c2.441 1.193 4.362-.002 4.362-3.152 0-3.237-1.126-4.675-4.438-5.827-1.307-.448-3.728-1.186-5.39-1.502zm4.656 16.241 6.296-2.275c.715-.258.826-.625.246-.818-.586-.192-1.637-.139-2.357.123l-4.205 1.5V14.98l.24-.085s1.201-.42 2.913-.615c1.696-.18 3.785.03 5.437.661 1.848.601 2.04 1.472 1.576 2.072-.465.6-1.622 1.036-1.622 1.036l-8.544 3.107V18.86zM1.807 18.6c-1.9-.545-2.214-1.668-1.352-2.32.801-.586 2.16-1.052 2.16-1.052l5.615-2.013v2.313L4.205 17c-.705.271-.825.632-.239.826.586.195 1.637.15 2.343-.12L8.247 17v2.074c-.12.03-.256.044-.39.073-1.939.331-3.996.196-6.038-.479z\"/>", "apple": "<path d=\"M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701\"/>", "vb": "<path d=\"m15.767 14.171.097-5.05H12.4V5.197h3.99L16.872 0H7.128v24l5.271-.985V14.17z\"/>", "rb": "<path d=\"M18.926 23.998 0 18.892 5.075.002 24 5.108ZM15.348 10.09l-5.282-1.453-1.414 5.273 5.282 1.453z\"/>", "cr": "<path d=\"M2.909 13.436C2.914 7.61 7.642 2.893 13.468 2.898c5.576.005 10.137 4.339 10.51 9.819q.021-.351.022-.706C24.007 5.385 18.64.006 12.012 0S.007 5.36 0 11.988 5.36 23.994 11.988 24q.412 0 .815-.027c-5.526-.338-9.9-4.928-9.894-10.538Zm16.284.155a4.1 4.1 0 0 1-4.095-4.103 4.1 4.1 0 0 1 2.712-3.855 8.95 8.95 0 0 0-4.187-1.037 9.007 9.007 0 1 0 8.997 9.016q-.001-.847-.15-1.651a4.1 4.1 0 0 1-3.278 1.63Z\"/>", "sn": "<path d=\"M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301a1 1 0 0 1 .464-.104c.182 0 .359.029.509.09.45.149.734.479.734.838q.022.674-1.213 1.168c-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509a.6.6 0 0 1-.045.225c-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03a3 3 0 0 1-.538-.074 6 6 0 0 0-1.273-.135c-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884a7 7 0 0 0-.928-.074c-.54 0-.958.089-1.272.149a3 3 0 0 1-.54.074c-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226a.6.6 0 0 1-.055-.225.496.496 0 0 1 .42-.509c3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809a2 2 0 0 1-.346-.119c-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z\"/>", "wa": "<path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413\"/>", "xb": "<g transform=\"translate(1 1) scale(0.0430)\"><path d=\"M369.9 318.2c44.3 54.3 64.7 98.8 54.4 118.7-7.9 15.1-56.7 44.6-92.6 55.9-29.6 9.3-68.4 13.3-100.4 10.2-38.2-3.7-76.9-17.4-110.1-39C93.3 445.8 87 438.3 87 423.4c0-29.9 32.9-82.3 89.2-142.1 32-33.9 76.5-73.7 81.4-72.6 9.4 2.1 84.3 75.1 112.3 109.5M188.6 143.8c-29.7-26.9-58.1-53.9-86.4-63.4-15.2-5.1-16.3-4.8-28.7 8.1-29.2 30.4-53.5 79.7-60.3 122.4-5.4 34.2-6.1 43.8-4.2 60.5 5.6 50.5 17.3 85.4 40.5 120.9 9.5 14.6 12.1 17.3 9.3 9.9-4.2-11-.3-37.5 9.5-64 14.3-39 53.9-112.9 120.3-194.4m311.6 63.5C483.3 127.3 432.7 77 425.6 77c-7.3 0-24.2 6.5-36 13.9-23.3 14.5-41 31.4-64.3 52.8C367.7 197 427.5 283.1 448.2 346c6.8 20.7 9.7 41.1 7.4 52.3-1.7 8.5-1.7 8.5 1.4 4.6 6.1-7.7 19.9-31.3 25.4-43.5 7.4-16.2 15-40.2 18.6-58.7 4.3-22.5 3.9-70.8-.8-93.4M141.3 43C189 40.5 251 77.5 255.6 78.4c.7.1 10.4-4.2 21.6-9.7 63.9-31.1 94-25.8 107.4-25.2-63.9-39.3-152.7-50-233.9-11.7-23.4 11.1-24 11.9-9.4 11.2\"/></g>", "gp": "<path d=\"m22.018 13.298-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594M1.337.924a1.5 1.5 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087zm12.207 10.065 3.258-3.238L3.45.195a1.47 1.47 0 0 0-.946-.179zm0 2.067-11 10.933c.298.036.612-.016.906-.183l13.324-7.54z\"/>", "dp": "<text x=\"12\" y=\"16.2\" text-anchor=\"middle\" font-family=\"Montserrat,Arial,sans-serif\" font-weight=\"800\" font-size=\"11.5\">D+</text>"};
+const SHOP=window.SHOP||{};const PAY=SHOP.payments||{};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let CAT=null,cart=[],ref=null,t0=Date.now();
+const ico=(k,fg,c1,c2,s)=>`<div class="tile" style="background:${c1};${s||''}"><svg viewBox="0 0 24 24" fill="${fg}">${ICONS[k]}</svg></div>`;
+const fm=n=>(Math.round(n*100)/100).toString().replace('.',',');
+const fcf=n=>String(Math.round(n*(CAT?.fcRate||2250))).replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f')+' FC';
+const P=id=>CAT.products.find(p=>p.id===id);
+const findOpt=oid=>{for(const p of CAT.products)for(const o of p.options)if(o.id===oid)return{p,o}};
+function save(){try{localStorage.setItem('cart',JSON.stringify(cart))}catch{}}
+function load(){try{cart=JSON.parse(localStorage.getItem('cart')||'[]').filter(i=>findOpt(i.oid))}catch{cart=[]}}
+const count=()=>cart.reduce((a,i)=>a+i.qty,0);
+const total=()=>cart.reduce((a,i)=>a+findOpt(i.oid).o.price*i.qty,0);
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1400)}
+function openSheet(h){$('#sheet').innerHTML=h;$('#veil').classList.add('on');$('#sheet').scrollTop=0;document.body.style.overflow='hidden'}
+function closeSheet(){$('#veil').classList.remove('on');document.body.style.overflow=''}
+function refresh(){const n=count();const b=$('#cartCount');b.hidden=!n;b.textContent=n;$('#cartbar').classList.toggle('on',n>0);
+  if(n){$('#barN').textContent=n+(n>1?' articles':' article');$('#barT').textContent=fm(total())+' $ · '+fcf(total())}}
+function mountHome(){
+  $('#shopName').textContent=SHOP.name||'Boutique';document.title=(SHOP.name||'Boutique')+' · Cartes région France';$('#foot').textContent=SHOP.name||'';$('#yr').textContent=new Date().getFullYear();
+  $('#waIco').innerHTML=ICONS.wa;$('#waTop').href='https://wa.me/'+(SHOP.whatsapp||'')+'?text='+encodeURIComponent('Bonjour, j’ai une question sur une carte.');
+  $('#grid').innerHTML=CAT.products.map(p=>{const min=Math.min(...p.options.map(o=>o.price));return `<button class="prod" data-act="prod" data-id="${p.id}">${ico(p.id,p.fg,p.c1,p.c2)}<div><h3>${esc(p.name)}</h3><small>${esc(p.subtitle)}</small></div><div class="from">À partir de <b>${fm(min)} $</b></div></button>`}).join('')}
+function showProd(id){const p=P(id);
+  openSheet(`<div class="sh">${ico(p.id,p.fg,p.c1,p.c2,'width:46px;height:46px;border-radius:12px')}<h3>${esc(p.name)}<small style="display:block;color:var(--mut);font-size:12.5px;font-weight:400">${esc(p.subtitle)}</small></h3><button class="x" data-act="close" aria-label="Fermer">✕</button></div>
+  ${p.options.map(o=>`<div class="opt"><div class="l" style="background:${p.c1};color:${p.fg}">${esc(o.label)}</div><div class="p"><b>${fm(o.price)} $</b><small>${fcf(o.price)}</small></div><button class="add" data-act="add" data-oid="${o.id}">+ Ajouter</button></div>`).join('')}
+  <p class="hint" style="margin-top:10px">Région France uniquement. Code livré par e-mail.</p>`)}
+function addItem(oid,btn){const it=cart.find(i=>i.oid===oid);if(it)it.qty=Math.min(10,it.qty+1);else cart.push({oid,qty:1});save();refresh();
+  const q=cart.find(i=>i.oid===oid).qty;
+  if(btn){btn.classList.add('added');btn.textContent='✓ Ajouté'+(q>1?' ×'+q:'');clearTimeout(btn._t);btn._t=setTimeout(()=>{btn.classList.remove('added');btn.textContent='+ Ajouter'},1300)}
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const tgt=$('#cartTop');
+  if(btn&&!calm&&btn.animate){const a=btn.getBoundingClientRect(),c=tgt.getBoundingClientRect();
+    const d=document.createElement('div');d.className='fly';d.style.left=(a.left+a.width/2-11)+'px';d.style.top=(a.top+a.height/2-11)+'px';document.body.appendChild(d);
+    const dx=c.left+c.width/2-(a.left+a.width/2),dy=c.top+c.height/2-(a.top+a.height/2);
+    const an=d.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${dx*.5}px,${dy*.5-60}px) scale(1.15)`,opacity:1,offset:.45},{transform:`translate(${dx}px,${dy}px) scale(.35)`,opacity:.9}],{duration:650,easing:'cubic-bezier(.4,0,.2,1)'});
+    an.onfinish=()=>{d.remove();bump()}}
+  else bump();
+  toast('Ajouté au panier ✓')}
+function bump(){const b=$('#cartCount'),t=$('#cartTop'),bar=$('#cartbar');for(const el of [b,t,bar]){el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump')}}
+function showCart(){
+  if(!cart.length){openSheet(`<div class="sh"><h3>Panier</h3><button class="x" data-act="close">✕</button></div><p class="sub">Ton panier est vide.</p><button class="btn block" data-act="close">Voir les produits</button>`);return}
+  openSheet(`<div class="sh"><h3>Ton panier</h3><button class="x" data-act="close" aria-label="Fermer">✕</button></div>
+  ${cart.map(i=>{const {p,o}=findOpt(i.oid);return `<div class="line">${ico(p.id,p.fg,p.c1,p.c2)}<div class="n">${esc(p.name)} ${esc(o.label)}<small>${fm(o.price)} $ · ${fcf(o.price)}</small></div><div class="qty"><button data-act="dec" data-oid="${i.oid}" aria-label="Moins">−</button><span>${i.qty}</span><button data-act="inc" data-oid="${i.oid}" aria-label="Plus">+</button></div></div>`}).join('')}
+  <div class="tot"><span>Total</span><b>${fm(total())} $</b></div><div class="fc">${fcf(total())}</div>
+  <button class="btn block" data-act="checkout">Continuer</button>`)}
+function changeQty(oid,d){const it=cart.find(i=>i.oid===oid);if(!it)return;it.qty+=d;if(it.qty<=0)cart=cart.filter(i=>i!==it);if(it.qty>10)it.qty=10;save();refresh();showCart()}
+function newRef(){const A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let r='';try{const u=new Uint32Array(6);crypto.getRandomValues(u);for(const x of u)r+=A[x%A.length]}catch{for(let i=0;i<6;i++)r+=A[Math.floor(Math.random()*A.length)]}return 'CMD-'+r}
+function copyTxt(t,btn){const ok=()=>{if(!btn)return;const o=btn.dataset.l||btn.textContent;btn.dataset.l=o;btn.textContent='Copié ✓';clearTimeout(btn._t);btn._t=setTimeout(()=>btn.textContent=o,1300)};try{navigator.clipboard.writeText(t).then(ok,()=>{})}catch{}}
+function methods(){const m=[];
+  if(PAY.airtel&&PAY.airtel.number)m.push({k:'airtel',n:'Airtel Money',c:'#ef2b2d',t:'AM'});
+  if(PAY.orange&&PAY.orange.number)m.push({k:'orange',n:'Orange Money',c:'#ff7900',t:'OM'});
+  if(PAY.card&&PAY.card.url)m.push({k:'card',n:'Carte Visa / Mastercard',c:'#3b5bff',t:'VISA'});
+  if(!m.length)m.push({k:'whatsapp',n:'Payer via WhatsApp',c:'#25d366',t:'WA'});return m}
+let sel=null;
+function showCheckout(err){
+  if(!ref)ref=newRef();
+  const ms=methods();if(!sel||!ms.find(m=>m.k===sel))sel=ms[0].k;
+  const f=window.__form||{};
+  openSheet(`<div class="sh"><h3>Finaliser ma commande</h3><button class="x" data-act="close" aria-label="Fermer">✕</button></div>
+  <div style="background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px">${cart.map(i=>{const {p,o}=findOpt(i.oid);return `<div style="display:flex;justify-content:space-between;gap:10px;padding:3px 0"><span>${i.qty} × ${esc(p.name)} ${esc(o.label)}</span><b>${fm(o.price*i.qty)} $</b></div>`}).join('')}
+  <div style="display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:6px;padding-top:8px;font-weight:700"><span>Total</span><span style="">${fm(total())} $ <small style="color:var(--mut);font-weight:600">(${fcf(total())})</small></span></div></div>
+  <form id="co" novalidate>
+   <label class="f" for="fn">Ton nom</label><input type="text" id="fn" autocomplete="name" value="${esc(f.name||'')}" placeholder="Prénom Nom">
+   <label class="f" for="fe">Ton e-mail (c’est là que ton code arrive)</label><input type="email" id="fe" autocomplete="email" inputmode="email" value="${esc(f.email||'')}" placeholder="exemple@gmail.com">
+   <label class="f" for="fe2">Confirme ton e-mail</label><input type="email" id="fe2" autocomplete="off" inputmode="email" value="${esc(f.email2||'')}" placeholder="Retape ton e-mail"><p class="hint">Ton code sera envoyé depuis <b>${esc(SHOP.email)}</b>. Pense à regarder tes spams.</p>
+   <label class="f" for="fw">Ton WhatsApp (facultatif)</label><input type="tel" id="fw" autocomplete="tel" inputmode="tel" value="${esc(f.wa||'')}" placeholder="+243 …">
+   <div class="hp" aria-hidden="true"><input type="text" id="hp" tabindex="-1" autocomplete="off"></div>
+   <label class="f" style="margin-top:20px">Comment tu paies ?</label>
+   <div class="paym">${ms.map(m=>`<label class="pm ${m.k===sel?'sel':''}"><input type="radio" name="pm" value="${m.k}" ${m.k===sel?'checked':''}><span class="dot" style="background:${m.c};color:#fff">${m.t}</span>${m.n}</label>`).join('')}</div>
+   <div id="how"></div>
+   <label class="check"><input type="checkbox" id="rg" ${f.rg?'checked':''}><span>Je confirme que mon compte (PlayStation, Apple, Xbox, Google Play, Disney+, Epic Games, Roblox, Crunchyroll, Snapchat) est en <b>région France</b>. Une carte France ne fonctionne pas sur un autre pays.</span></label>
+   ${err?`<div class="err" role="alert">${esc(err)}</div>`:''}
+   <button class="btn ok block" style="margin-top:18px" type="submit" id="sub">${sel==='whatsapp'?'Continuer sur WhatsApp':'J’ai payé · envoyer ma commande'}</button>
+   <p class="hint" style="text-align:center;margin-top:10px">Code de ta commande : <b>${ref}</b></p>
+  </form>`);
+  renderHow()}
+function dialpad(code,nm){if(!code)return '';const tel='tel:'+code.replace('#','%23');const keys=['1','2','3','4','5','6','7','8','9','*','0','#'];const hi=new Set(code.split(''));
+  return `<div class="dial"><div class="dscr"><small>Compose ce code pour ${nm}</small><strong>${esc(code)}</strong></div>
+  <div class="dkeys">${keys.map(k=>`<span class="dk${hi.has(k)?' on':''}">${k}</span>`).join('')}</div>
+  <a class="dcall" href="${tel}"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.250.2 2.450.57 3.600a1 1 0 0 1-.25 1z"/></svg>Composer ${esc(code)}</a>
+  <button type="button" class="cbtn dcopy" data-act="copy" data-t="${esc(code)}">Copier ${esc(code)}</button>
+  <p class="hint" style="text-align:center">Si le téléphone ne s’ouvre pas, copie le code et colle-le dans l’application Téléphone.</p></div>`}
+function renderHow(){const amt=fm(total());const fc=fcf(total());const el=$('#how');if(!el)return;
+  const pr=`<label class="f" for="pr">Numéro de transaction ou numéro qui a payé (facultatif)</label><input type="text" id="pr" autocomplete="off" placeholder="Ex. : numéro de transaction du SMS" value="${esc((window.__form||{}).pr||'')}">`;
+  if(sel==='airtel'||sel==='orange'){const n=PAY[sel];const nm=sel==='airtel'?'Airtel Money':'Orange Money';
+    el.innerHTML=`<div class="how"><b>Paie directement, sans nous contacter d’abord.</b>
+    <div class="cp"><div><small>Numéro ${nm}</small><strong>${esc(n.number)}</strong></div><button type="button" class="cbtn" data-act="copy" data-t="${esc(n.number.replace(/\s/g,''))}">Copier</button></div>
+    <div class="cp"><div><small>Montant exact</small><strong>${amt} $</strong> <small style="display:inline;margin-left:4px">ou ${fc}</small></div><button type="button" class="cbtn" data-act="copy" data-t="${amt.replace(',','.')}">Copier</button></div>
+    <div class="cp"><div><small>Ton code de commande (à mettre en motif si possible)</small><strong>${ref}</strong></div><button type="button" class="cbtn" data-act="copy" data-t="${ref}">Copier</button></div>
+    ${dialpad(n.ussd,nm)}<ol style="margin-top:12px"><li>Touche « Composer » et suis le menu ${nm} pour envoyer le montant au numéro ci-dessus.</li><li>Garde le SMS de confirmation.</li><li>Reviens ici, puis envoie ta commande (le numéro de transaction est facultatif mais accélère la vérification).</li></ol></div>${pr}`}
+  else if(sel==='card'){el.innerHTML=`<div class="how"><ol><li>Touche le bouton pour payer <b>${amt} $</b> par carte.</li><li>Une fois le paiement fait, reviens ici et valide ta commande.</li></ol><a class="btn block" style="margin-top:12px" target="_blank" rel="noopener" href="${esc((PAY.card.url||'').replace('{amount}',encodeURIComponent(amt.replace(',','.'))).replace('{ref}',encodeURIComponent(ref)))}">Payer ${amt} $ par carte</a></div>${pr}`}
+  else{el.innerHTML=`<div class="how">Tu envoies ta commande sur WhatsApp à l’étape suivante : on te donne les moyens de paiement et on traite ta commande.</div>`}}
+function keepForm(){window.__form={name:$('#fn')?.value,email:$('#fe')?.value,email2:$('#fe2')?.value,wa:$('#fw')?.value,rg:$('#rg')?.checked,pr:$('#pr')?.value}}
+async function submitOrder(e){e.preventDefault();keepForm();const f=window.__form;
+  const bad=m=>showCheckout(m);
+  if((f.name||'').trim().length<2)return bad('Indique ton nom.');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test((f.email||'').trim()))return bad('Adresse e-mail invalide.');
+  if((f.email||'').trim().toLowerCase()!==(f.email2||'').trim().toLowerCase())return bad('Les deux adresses e-mail ne sont pas identiques.');
+  if(!f.rg)return bad('Coche la case pour confirmer que ton compte est en région France.');
+    const lines=cart.map(i=>{const {p,o}=findOpt(i.oid);return '- '+i.qty+' x '+p.name+' '+o.label+' ('+fm(o.price*i.qty)+' $)'}).join('\n');
+  const mn={airtel:'Airtel Money',orange:'Orange Money',card:'Carte',whatsapp:'À convenir'}[sel];
+  const msg='Bonjour, voici ma commande. CODE : '+ref+'\n'+lines+'\nTotal : '+fm(total())+' $ ('+fcf(total())+')\nPaiement : '+mn+(f.pr?' · transaction/numéro : '+f.pr.trim():'')+'\nNom : '+f.name.trim()+(f.wa?' · WhatsApp : '+f.wa.trim():'')+'\nE-mail pour recevoir le code : '+f.email.trim()+'\nMon compte est en région France.';
+  const o={id:ref,email:f.email.trim(),msg,total:total()};try{localStorage.setItem('last',JSON.stringify(o))}catch{}cart=[];save();refresh();ref=null;window.__form=null;showWA(o);mountLast()}
+function relanceMsg(id){return 'Bonjour, je relance ma commande. CODE : '+id}
+function showWA(o){openSheet(`<div class="done"><div class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color:var(--ok)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  <h3 style="font-size:22px;font-weight:700;letter-spacing:-.02em">Dernière étape</h3>
+  <p class="sub" style="margin:6px 0 10px">Ton code de commande :</p>
+  <div class="cp" style="justify-content:center;text-align:left"><strong style="font-size:22px;letter-spacing:.06em">${esc(o.id)}</strong><button type="button" class="cbtn" data-act="copy" data-t="${esc(o.id)}">Copier</button></div>
+  <p class="sub" style="margin:12px 0 14px">Touche le bouton pour nous envoyer ta commande sur WhatsApp. <b>Elle n’est enregistrée qu’après cet envoi.</b> Ton code de carte sera envoyé à <b>${esc(o.email)}</b> depuis <b>${esc(SHOP.email)}</b> dès que ta commande est traitée. Regarde aussi tes spams.</p>
+  <a class="btn block" style="background:var(--wa);color:#04281a" target="_blank" rel="noopener" href="https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent(o.msg)}">Envoyer ma commande sur WhatsApp</a>
+  <div class="wait" style="margin-top:14px"><b>L’attente est longue ?</b><p class="hint" style="margin-top:4px">Écris-nous sur WhatsApp en envoyant ton code <b>${esc(o.id)}</b> : on reconnaît ta commande et on la traite plus vite.</p><a class="btn ghost block" style="margin-top:10px" target="_blank" rel="noopener" href="https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent(relanceMsg(o.id))}">Relancer avec mon code</a></div>
+  <p class="hint">Numéro WhatsApp : ${esc(SHOP.whatsappDisplay)}</p>
+  <button class="btn ghost block" style="margin-top:10px" data-act="close">Fermer</button></div>`)}
+function mountLast(){const el=$('#last');if(!el)return;let o=null;try{o=JSON.parse(localStorage.getItem('last')||'null')}catch{}
+  if(!o||!o.id){el.hidden=true;return}el.hidden=false;el.innerHTML=`<div><small>Ta dernière commande</small><strong>${esc(o.id)}</strong></div><button type="button" class="cbtn" data-act="again">Voir</button>`}
+function showDone(o){openSheet(`<div class="done"><div class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color:var(--ok)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  <h3 style="font-size:22px;font-weight:700;letter-spacing:-.02em">Commande reçue !</h3><div class="refn">${esc(o.id)}</div>
+  <p class="sub" style="margin:8px 0 0">Merci, patiente un instant.</p>
+  <div class="wait"><div class="row"><i class="d1">✓</i><span>Commande envoyée</span></div><div class="row"><i class="d2">2</i><span><b>On vérifie ton paiement et on prépare ta carte</b></span></div><div class="row"><i class="d3">3</i><span>Ton code arrive par e-mail à <b>${esc(o.email)}</b></span></div></div>
+  <p class="hint">Pense à regarder tes spams. Garde ta référence <b>${esc(o.id)}</b> en cas de question.</p>
+  <a class="btn block" style="margin-top:14px;background:var(--wa);color:#04281a" target="_blank" rel="noopener" href="https://wa.me/${SHOP.whatsapp}?text=${encodeURIComponent('Bonjour, ma commande '+o.id+' ')}">Nous écrire sur WhatsApp</a>
+  <button class="btn ghost block" style="margin-top:10px" data-act="close">Fermer</button></div>`)}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-act]');if(!a)return;const act=a.dataset.act;
+  if(act==='prod')showProd(a.dataset.id);else if(act==='add')addItem(a.dataset.oid,a);else if(act==='close')closeSheet();
+  else if(act==='copy')copyTxt(a.dataset.t,a);else if(act==='again'){try{showWA(JSON.parse(localStorage.getItem('last')))}catch{}}else if(act==='inc')changeQty(a.dataset.oid,1);else if(act==='dec')changeQty(a.dataset.oid,-1);else if(act==='checkout'){window.__form=null;showCheckout()}});
+$('#veil').addEventListener('click',e=>{if(e.target.id==='veil')closeSheet()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+$('#cartTop').addEventListener('click',showCart);$('#barGo').addEventListener('click',showCart);
+document.addEventListener('submit',e=>{if(e.target.id==='co')submitOrder(e)});
+document.addEventListener('change',e=>{if(e.target.name==='pm'){keepForm();sel=e.target.value;showCheckout()}});
+Promise.resolve(CATALOG).then(c=>{CAT=c;load();mountHome();refresh();mountLast()}).catch(()=>{$('#grid').innerHTML='<p class="sub">Impossible de charger les produits. Réessaie dans un instant.</p>'});
+</script>
+
+</body></html>
